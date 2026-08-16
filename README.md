@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Tayyab Ali 👋
 
-<!--
-**Tayyabali707/tayyabali707** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a highly motivated **BSIT Graduate** from the University of Jhang with a solid foundation in software development, machine learning, and database management. I love leveraging technology-driven solutions to solve real-world problems.
 
-Here are some ideas to get you started:
+## 🚀 Featured Project
+* **[Tomato Plant Disease Detection System](#)** - An AI/ML image classification application using EfficientNetB0 and Flask.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Toolbox
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | Python, C++, SQL |
+| **AI / Machine Learning** | TensorFlow, Keras, OpenCV |
+| **Web & Database** | Web Development, Database Administration, SQL Queries |
+| **Tools & Security** | Git, Cyber Security Fundamentals, Information Security |
+| **Current Focus** | SAP ERP Basics, ABAP, Python for Data Science |
+
+## 🎓 Education
+* **BS in Information Technology** | University of Jhang (CGPA: 3.05/4.00)
+* **F.Sc Pre-Engineering** | Aspire Group of Colleges, Jhang
+
+## 📬 Connect with Me
+* **Email:** tayyabali707@gmail.com
+* **Location:** Rawalpindi, Pakistan
+*
