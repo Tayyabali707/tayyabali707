@@ -22,4 +22,4 @@ I am a highly motivated **BSIT Graduate** from the University of Jhang with a so
 ## 📬 Connect with Me
 * **Email:** tayyabali707@gmail.com
 * **Location:** Rawalpindi, Pakistan
-*
+* **Contact:** 03260087421
